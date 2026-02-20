@@ -1,0 +1,14 @@
+[project]
+name = "sentinel-ai"
+version = "0.1.0"
+description = "Multi-agent SecOps platform powered by Amazon Bedrock, Strands Agents, and Datadog"
+requires-python = ">=3.11"
+readme = "README.md"
+license = {text = "MIT"}
+
+[project.scripts]
+sentinel = "src.main:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
